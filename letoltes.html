@@ -95,13 +95,18 @@
 
 <script>
 /* Telefonon rögtön a megfelelő áruházba visz; számítógépen az oldal marad (QR-kóddal). Nincs követés, nincs süti.
-   Az Android-linkbe címke kerül, hogy a Play Console-ban lássuk, honnan jöttek: ?r=ajanlo (az appból ajánlva), ?r=qr; címke nélkül a hirdetés. */
+   Az Android-linkbe címke kerül, hogy a Play Console-ban lássuk, honnan jöttek: ?r=ajanlo (az appból ajánlva), ?r=qr; címke nélkül a hirdetés. A címke a Play app megnyitásakor is megmarad (market: referrer). */
 (function(){
   var m=/[?&]r=([a-z0-9_-]{1,20})/i.exec(location.search),r=m?m[1].toLowerCase():"";
   var ref=r?"utm_source%3D"+r+"%26utm_medium%3Dajanlas%26utm_campaign%3Dletoltes":"utm_source%3Dfacebook%26utm_medium%3Dhirdetes%26utm_campaign%3Dletoltes";
   var and=document.getElementById("and");and.href=and.href.split("&")[0]+"&referrer="+ref;
   var u=navigator.userAgent||"",isI=/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),isA=/Android/i.test(u);
-  var t=isI?document.getElementById("ios"):isA?and:null;if(t)location.replace(t.href)})();
+  /* Facebook/Instagram/Messenger beépített böngészője Androidon a Play weboldalát nyitja meg, nem az áruház appot
+     (nov.: a hirdetésből 4% telepített, iPhone-on 46%) → ott a Play Áruház appot nyitjuk meg; ha nem megy, a webes link a tartalék. */
+  if(isA&&/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|Orca/i.test(u))and.href="intent://details?id=hu.patanaplo.app&referrer="+ref+"#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url="+encodeURIComponent(and.href)+";end";
+  var t=isI?document.getElementById("ios"):isA?and:null;if(t)location.replace(t.href);
+  /* ha az áruház app mégsem nyílt meg (az oldal látszik még), a webes Play-link */
+  if(isA&&and.href.indexOf("intent:")===0){var fb=decodeURIComponent(and.href.split("S.browser_fallback_url=")[1].split(";")[0]);setTimeout(function(){if(!document.hidden)location.replace(fb)},2500)}})();
 </script>
 </body>
 </html>
