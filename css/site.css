@@ -389,3 +389,33 @@ p{margin:0}
 .giftbox b{display:block;font-size:17.5px;line-height:1.3}
 .giftbox span{display:block;margin-top:4px;font-size:15px;line-height:1.4;font-weight:600}
 .giftbox a{color:#0d1c2c;font-weight:800;text-decoration:underline;overflow-wrap:anywhere}
+
+/* dec. 2.: lovardás ajándék-űrlap */
+.giftbtn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:10px 16px;border-radius:12px;background:#0d1c2c;color:#f6d690!important;text-decoration:none!important;font-weight:800;font-size:15px}
+.gfsec{scroll-margin-top:70px}
+.gfgrid{display:grid;gap:36px;align-items:start}
+@media(min-width:900px){.gfgrid{grid-template-columns:1fr 1.05fr;gap:56px}}
+.gfsteps{margin:22px 0 0;padding-left:22px;display:grid;gap:12px;font-size:16.5px;line-height:1.45}
+.gfsteps b{font-weight:800}
+.gfdl{margin-top:22px}
+.gform{display:grid;gap:16px;padding:clamp(22px,3.5vw,34px);border-radius:24px;background:var(--card);border:2px solid var(--gold);box-shadow:var(--shadow)}
+.gform label{display:grid;gap:7px;font-weight:800;font-size:15.5px;color:var(--ink)}
+.gform label i{font-style:normal;color:#c0392b}
+.gform small{font-weight:600;color:var(--muted)}
+.gform input,.gform select,.gform textarea{font:600 16px/1.35 var(--body);color:var(--ink);background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;box-sizing:border-box;min-height:48px}
+.gform textarea{resize:vertical;min-height:84px}
+.gform input:focus,.gform select:focus,.gform textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,164,65,.25)}
+.gfrow{display:grid;gap:16px}
+@media(min-width:560px){.gfrow{grid-template-columns:1fr 1fr}}
+.gform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.gform .gfchk{display:flex;gap:12px;align-items:flex-start;font-weight:600;font-size:14.5px;line-height:1.45;color:var(--muted)}
+.gform .gfchk input{width:22px;height:22px;min-height:0;flex:none;margin-top:1px;accent-color:#c98f2b}
+.gferr{margin:0;padding:10px 14px;border-radius:12px;background:#fde2e2;color:#a3261b;font-weight:700;font-size:15px}
+.gfbtn{min-height:56px;border:0;border-radius:14px;background:linear-gradient(135deg,#e6b553,#c98f2b);color:#0d1c2c;font:800 17.5px/1 var(--body);cursor:pointer;box-shadow:0 14px 30px -14px rgba(201,143,43,.9)}
+.gfbtn:disabled{opacity:.7;cursor:wait}
+.gfnote{margin:0;font-size:14px;color:var(--muted);text-align:center}
+.gfok{padding:6px 2px}
+.gfok b{display:block;font-size:22px;font-family:var(--disp,inherit);margin-bottom:6px;color:var(--ink)}
+.gfok p{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
+.gform [hidden]{display:none!important}
+.gform label>span{display:block}
