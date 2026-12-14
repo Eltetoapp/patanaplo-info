@@ -95,11 +95,14 @@
 
 <script>
 /* Telefonon rögtön a megfelelő áruházba visz; számítógépen az oldal marad (QR-kóddal). Nincs követés, nincs süti.
-   Az Android-linkbe címke kerül, hogy a Play Console-ban lássuk, honnan jöttek: ?r=ajanlo (az appból ajánlva), ?r=qr; címke nélkül a hirdetés. A címke a Play app megnyitásakor is megmarad (market: referrer). */
+   Az Android- és az iPhone-linkbe címke kerül, hogy a Play Console-ban és az App Store Connectben lássuk, honnan jöttek: ?r=ajanlo (az appból ajánlva), ?r=qr; címke nélkül a hirdetés. A címke a Play app megnyitásakor is megmarad (market: referrer). */
 (function(){
   var m=/[?&]r=([a-z0-9_-]{1,20})/i.exec(location.search),r=m?m[1].toLowerCase():"";
   var ref=r?"utm_source%3D"+r+"%26utm_medium%3Dajanlas%26utm_campaign%3Dletoltes":"utm_source%3Dfacebook%26utm_medium%3Dhirdetes%26utm_campaign%3Dletoltes";
   var and=document.getElementById("and");and.href=and.href.split("&")[0]+"&referrer="+ref;
+  /* iPhone: az Apple saját kampánylinkje (pt = a fejlesztői azonosító, ct = a címke), így az App Store Connectben
+     (Analytics → Acquisition → Campaigns) címkénként látszik a letöltés és a használat. Címke nélkül: facebook. */
+  var ios=document.getElementById("ios");ios.href=ios.href.split("?")[0]+"?pt=129575963&ct="+(r||"facebook")+"&mt=8";
   var u=navigator.userAgent||"",isI=/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),isA=/Android/i.test(u);
   /* Facebook/Instagram/Messenger beépített böngészője Androidon a Play weboldalát nyitja meg, nem az áruház appot
      (nov.: a hirdetésből 4% telepített, iPhone-on 46%) → ott a Play Áruház appot nyitjuk meg; ha nem megy, a webes link a tartalék. */
