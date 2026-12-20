@@ -212,10 +212,12 @@ p{margin:0}
 .slim{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:880px;margin:18px auto 0}
 .slim>*{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;text-decoration:none}
 .slim b{font-family:var(--head);font-size:18px}
-.slim span{color:var(--mu);font-size:15px}
+.slim span{color:var(--ink);font-size:15px}
+.price .save,.slim .save{display:inline-block;background:#E9F3EA;color:#1F6B33;font-weight:800;font-size:13px;line-height:1.2;padding:3px 9px;border-radius:999px;margin-left:4px;white-space:nowrap}
+.slim .save{display:table;margin:5px 0 0 auto}.slim>*>span:last-child{text-align:right;flex-shrink:0}
 .slim i{font-style:normal;color:var(--gold);font-weight:900}
 .pnote{text-align:center;color:var(--mu);font-size:14.5px;margin:22px auto 0;max-width:700px}
-@media (max-width:760px){.prices,.slim{grid-template-columns:1fr}}
+@media (max-width:760px){.prices,.slim{grid-template-columns:1fr}.price .tag{position:static;display:inline-block;margin:0 0 10px}}
 
 /* kérdések */
 .faq{max-width:860px;margin:0 auto;display:grid;gap:10px}
