@@ -61,7 +61,7 @@ p{margin:0}
 .home .top.solid{background:rgba(255,255,255,.95);border-color:var(--line);color:var(--ink);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px)}
 .home .top.solid .nbtn{background:var(--ink);color:#fff}
 @media (max-width:860px){
-  .top .wrap{height:62px;gap:12px}
+  .top .wrap{height:62px;gap:12px}.top .nbtn{padding-inline:14px}
   .top nav{display:none}
   .nbtn{margin-left:auto;padding:9px 16px}
   .mtog{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;border:0;background:transparent;color:inherit;cursor:pointer}
@@ -74,7 +74,7 @@ p{margin:0}
 
 /* ---------- letöltés gombok ---------- */
 .dl{display:flex;flex-wrap:wrap;gap:12px}
-.dl-btn{display:inline-flex;align-items:center;gap:10px;background:#0B0B0C;color:#fff;border:1px solid #333;border-radius:14px;padding:11px 20px 11px 16px;text-decoration:none;min-height:56px;transition:transform .15s}
+.dl-btn{max-width:100%;display:inline-flex;align-items:center;gap:10px;background:#0B0B0C;color:#fff;border:1px solid #333;border-radius:14px;padding:11px 20px 11px 16px;text-decoration:none;min-height:56px;transition:transform .15s}
 .dl-btn:hover{transform:translateY(-1px)}
 .dl-btn svg{flex:none}
 .dl-btn small{display:block;font-size:12px;line-height:1.1;opacity:.8;font-weight:600}
@@ -107,8 +107,10 @@ p{margin:0}
   .hero{background:var(--night)}
   .hero .bg{height:440px}
   .hero::before{background:linear-gradient(180deg,rgba(14,22,36,.3) 0,rgba(14,22,36,.05) 160px,var(--night) 440px)}
-  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:290px;padding-bottom:48px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:290px;padding-bottom:48px}
   .chips{display:none}
+  .hero h1{font-size:clamp(33px,11vw,56px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .top .wrap{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 }
 
 /* ---------- tények sáv ---------- */
@@ -186,7 +188,7 @@ p{margin:0}
 .ylist q{display:block;font-style:italic;color:var(--on-m);font-size:15px}
 .ylist b{color:#fff}
 .gift{background:rgba(227,176,75,.14);border:1px solid rgba(227,176,75,.4);border-radius:16px;padding:16px 18px;margin:0 0 22px}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font-weight:800;text-decoration:none;background:var(--gold2);color:var(--ink)}
+.btn{max-width:100%;overflow-wrap:anywhere;display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font-weight:800;text-decoration:none;background:var(--gold2);color:var(--ink)}
 .btn.line{background:transparent;color:inherit;border:1.5px solid currentColor}
 @media (max-width:860px){.yard .wrap{grid-template-columns:1fr;gap:36px}.yard .photo img{aspect-ratio:16/11}}
 
@@ -208,7 +210,8 @@ p{margin:0}
 .price .amt small{font-size:18px;color:var(--mu);font-weight:700}
 .price .yr{color:var(--mu);font-size:15px}
 .price ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;font-size:16px}
-.price li::before{content:"✓";color:var(--gold);font-weight:900;margin-right:9px}
+.price li{position:relative;padding-left:26px}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:900}
 .slim{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:880px;margin:18px auto 0}
 .slim>*{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;text-decoration:none}
 .slim b{font-family:var(--head);font-size:18px}
@@ -262,11 +265,11 @@ p{margin:0}
 .foot .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
 .foot h4{font:800 13px/1.2 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0 0 14px}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.foot a{text-decoration:none}
+.foot a{text-decoration:none;overflow-wrap:anywhere}
 .foot a:hover{text-decoration:underline;color:var(--ink)}
 .foot .logo{color:var(--ink);margin-bottom:12px}
 .foot small{display:block;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13.5px}
-@media (max-width:860px){.foot .cols{grid-template-columns:1fr 1fr}.foot .cols>div:first-child{grid-column:1/-1}}
+@media (max-width:860px){.foot .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.foot .cols>div:first-child{grid-column:1/-1}}
 
 /* telefonon alul mindig látható letöltés sáv */
 .bar{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:60;display:none;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:18px;padding:10px 10px 10px 14px;box-shadow:0 16px 40px -10px rgba(0,0,0,.45);transform:translateY(140%);transition:transform .3s}
