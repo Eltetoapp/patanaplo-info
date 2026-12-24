@@ -225,6 +225,8 @@
   var m=/[?&]r=([a-z0-9_-]{1,20})/i.exec(location.search),r=m?m[1].toLowerCase():"";
   var ref=r?"utm_source%3D"+r+"%26utm_medium%3Dajanlas%26utm_campaign%3Dletoltes":"utm_source%3Dfooldal%26utm_medium%3Dweboldal%26utm_campaign%3Dletoltes";
   document.querySelectorAll("[data-and]").forEach(function(a){a.href=a.href.split("&")[0]+"&referrer="+ref});
+  /* iPhone: ugyanez a címke az Apple kampánylinkjében (ct), így ott is látszik, honnan jöttek */
+  if(r)document.querySelectorAll('a[href*="ct=weboldal"]').forEach(function(a){a.href=a.href.replace("ct=weboldal","ct="+r)});
   /* telefonon a saját áruház gombja legyen elöl */
   if(/Android/i.test(navigator.userAgent||""))document.querySelectorAll(".dl [data-and]").forEach(function(a){a.parentNode.insertBefore(a,a.parentNode.firstChild)});
   /* menü telefonon */

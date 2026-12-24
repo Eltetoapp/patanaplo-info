@@ -40,7 +40,6 @@
 .isteps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--night);font:800 15px/28px var(--body);text-align:center}
 .fb{margin-top:14px;max-width:460px;border-radius:14px;padding:12px 14px;background:rgba(217,164,65,.12);border:1px solid rgba(217,164,65,.35);color:var(--on-night)}
 .fb a{color:var(--gold);font-weight:800}
-.en{margin-top:26px;max-width:520px;font-size:14.5px;color:var(--on-night-m)}
 .copied{color:var(--gold2);font-weight:700;font-size:14px;min-height:20px;margin-top:6px}
 @media (max-width:420px){.inv .dl.two{grid-template-columns:1fr}}
 </style>
@@ -56,38 +55,37 @@
 <section class="night inv" aria-labelledby="h1">
   <div class="wrap">
     <div class="hero-copy">
-      <span class="eyebrow">Meghívó</span>
-      <h1 id="h1">Meghívtak egy ló közös vezetésére</h1>
-      <p class="lead" id="intro">A ló gazdája meghívott a Patanaplóba: a saját telefonodon látod és vezeted a ló teendőit, edzéseit és költségeit. Neked ingyenes.</p>
+      <span class="eyebrow" data-t="eb">Meghívó</span>
+      <h1 id="h1" data-t="h1">Meghívtak egy ló közös vezetésére</h1>
+      <p class="lead" id="intro" data-t="intro">A ló gazdája meghívott a Patanaplóba: a saját telefonodon látod és vezeted a ló teendőit, edzéseit és költségeit. Neked ingyenes.</p>
 
       <div id="ok" hidden>
         <div class="codebox">
-          <span class="lbl">Meghívókód</span>
+          <span class="lbl" data-t="lbl">Meghívókód</span>
           <span class="code" id="code"></span>
-          <button class="ghostbtn" type="button" id="copy">Kód másolása</button>
+          <button class="ghostbtn" type="button" id="copy" data-t="copy">Kód másolása</button>
           <div class="copied" id="copied" aria-live="polite"></div>
         </div>
         <div class="dl" id="open-row">
-          <a class="dl-btn" id="open" href="#"><span>Megnyitás az appban</span></a>
+          <a class="dl-btn" id="open" href="#"><span data-t="open">Megnyitás az appban</span></a>
         </div>
-        <p class="fb" id="fb" hidden>Nincs még meg az app? <a id="fb-dl" href="https://apps.apple.com/app/apple-store/id6820250520?pt=129575963&amp;ct=meghivo&amp;mt=8">Töltsd le</a>, aztán koppints újra erre a linkre.</p>
+        <p class="fb" id="fb" data-t="fb" hidden>Nincs még meg az app? <a id="fb-dl" href="https://apps.apple.com/app/apple-store/id6820250520?pt=129575963&amp;ct=meghivo&amp;mt=8">Töltsd le</a>, aztán koppints újra erre a linkre.</p>
         <ol class="isteps">
-          <li>Töltsd le az appot (lent a gomb).</li>
-          <li>Koppints újra erre a linkre, vagy az appban válaszd a „Meghívókódot kaptam” lehetőséget, és írd be a kódot.</li>
+          <li data-t="s1">Töltsd le az appot (lent a gomb).</li>
+          <li data-t="s2">Koppints újra erre a linkre, vagy az appban válaszd a „Meghívókódot kaptam” lehetőséget, és írd be a kódot.</li>
         </ol>
       </div>
 
       <div id="bad" hidden>
-        <p class="fb">Ez a link nem teljes, vagy hibás benne a kód. Kérd meg a ló gazdáját, hogy küldje el újra a meghívót, vagy írd be a kódot az appban („Meghívókódot kaptam”).</p>
+        <p class="fb" data-t="bad">Ez a link nem teljes, vagy hibás benne a kód. Kérd meg a ló gazdáját, hogy küldje el újra a meghívót, vagy írd be a kódot az appban („Meghívókódot kaptam”).</p>
       </div>
 
       <div class="dl two" id="stores">
-        <a class="dl-btn alt" id="ios" href="https://apps.apple.com/app/apple-store/id6820250520?pt=129575963&amp;ct=meghivo&amp;mt=8"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span>Letöltés iPhone-ra</span></a>
-        <a class="dl-btn alt" id="and" href="https://play.google.com/store/apps/details?id=hu.patanaplo.app&amp;referrer=utm_source%3Dmeghivo%26utm_medium%3Dajanlas%26utm_campaign%3Dletoltes"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .4.4.6.7.4L21 12.4c.3-.2.3-.6 0-.8L4.7 2.2c-.3-.2-.7 0-.7.4z"/></svg><span>Letöltés Androidra</span></a>
+        <a class="dl-btn alt" id="ios" href="https://apps.apple.com/app/apple-store/id6820250520?pt=129575963&amp;ct=meghivo&amp;mt=8"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span data-t="ios">Letöltés iPhone-ra</span></a>
+        <a class="dl-btn alt" id="and" href="https://play.google.com/store/apps/details?id=hu.patanaplo.app&amp;referrer=utm_source%3Dmeghivo%26utm_medium%3Dajanlas%26utm_campaign%3Dletoltes"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .4.4.6.7.4L21 12.4c.3-.2.3-.6 0-.8L4.7 2.2c-.3-.2-.7 0-.7.4z"/></svg><span data-t="and_">Letöltés Androidra</span></a>
       </div>
 
-      <p class="en" lang="en">You've been invited to keep a horse's diary together in the Patanapló app. Download the app, then tap this link again – or open the app, choose “I've got an invite code” and enter the code above.</p>
-      <p class="pp"><span>Egy lóra ingyenes, reklám nélkül.</span> <a href="../adatvedelem.html">Adatvédelmi tájékoztató</a></p>
+      <p class="pp"><span data-t="free">Egy lóra ingyenes, reklám nélkül.</span> <a href="../adatvedelem.html" data-t="priv">Adatvédelmi tájékoztató</a></p>
     </div>
   </div>
 </section>
@@ -100,6 +98,18 @@
   try{raw=m?decodeURIComponent(m[1].replace(/\+/g," ")):""}catch(e){raw=""}
   var c=raw.trim().toUpperCase(),ok=/^PATA-[A-Z0-9]{6}$/.test(c);
   var $=function(id){return document.getElementById(id)};
+  /* Az oldal nyelve a böngészőé: ha a magyar szerepel a nyelvek között (vagy a gép magyar időzónájú), magyar; különben angol.
+     A német és a lengyel kész, de addig nem él, amíg az app sem látszik ezeken a nyelveken (ON). */
+  var ON=["en"],LS=(navigator.languages||[navigator.language||""]).map(function(x){return String(x).slice(0,2).toLowerCase()}),TZ="";
+  try{TZ=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
+  var L=LS.indexOf("hu")>=0||TZ==="Europe/Budapest"?"hu":ON.indexOf(LS[0])>=0?LS[0]:"en";
+  var T={"en": {"title": "Invitation to Patanapló", "eb": "Invitation", "h1": "You've been invited to share a horse", "intro": "The horse's owner has invited you to Patanapló: see and keep the horse's jobs, sessions and costs on your own phone. It's free for you.", "lbl": "Invite code", "copy": "Copy code", "open": "Open in the app", "fb": "Don't have the app yet? <a href=\"#\">Download it<\/a>, then tap this link again.", "s1": "Download the app (button below).", "s2": "Tap this link again, or choose “I've got an invite code” in the app and enter the code.", "bad": "This link is incomplete or the code in it is wrong. Ask the horse's owner to send the invitation again, or enter the code in the app (“I've got an invite code”).", "ios": "Download for iPhone", "and_": "Download for Android", "free": "Free for one horse, no ads.", "priv": "Privacy policy", "privh": "../en/privacy.html", "done": "Copied: ", "sel": "Select the code and copy it."}, "de": {"title": "Einladung zu Patanapló", "eb": "Einladung", "h1": "Du wurdest eingeladen, ein Pferd gemeinsam zu betreuen", "intro": "Der Halter des Pferdes hat dich zu Patanapló eingeladen: Auf deinem eigenen Handy siehst und führst du Aufgaben, Trainings und Kosten des Pferdes. Für dich kostenlos.", "lbl": "Einladungscode", "copy": "Code kopieren", "open": "In der App öffnen", "fb": "Hast du die App noch nicht? <a href=\"#\">Lade sie herunter<\/a> und tippe dann noch einmal auf diesen Link.", "s1": "Lade die App herunter (Knopf unten).", "s2": "Tippe dann noch einmal auf diesen Link, oder wähle in der App „Ich habe einen Einladungscode“ und gib den Code ein.", "bad": "Dieser Link ist unvollständig, oder der Code darin ist falsch. Bitte den Halter des Pferdes, dir die Einladung noch einmal zu schicken, oder gib den Code in der App ein („Ich habe einen Einladungscode“).", "ios": "Für iPhone laden", "and_": "Für Android laden", "free": "Für ein Pferd kostenlos, ohne Werbung.", "priv": "Datenschutzerklärung", "privh": "../de/datenschutz.html", "done": "Kopiert: ", "sel": "Markiere den Code und kopiere ihn."}, "pl": {"title": "Zaproszenie do Patanapló", "eb": "Zaproszenie", "h1": "Zaproszono cię do wspólnego prowadzenia konia", "intro": "Właściciel konia zaprasza cię do Patanapló: na własnym telefonie widzisz i prowadzisz zadania, treningi i koszty konia. Dla ciebie za darmo.", "lbl": "Kod zaproszenia", "copy": "Skopiuj kod", "open": "Otwórz w aplikacji", "fb": "Nie masz jeszcze aplikacji? <a href=\"#\">Pobierz ją<\/a>, a potem dotknij tego linku jeszcze raz.", "s1": "Pobierz aplikację (przycisk poniżej).", "s2": "Dotknij tego linku jeszcze raz albo wybierz w aplikacji „Mam kod zaproszenia” i wpisz kod.", "bad": "Ten link jest niepełny albo kod jest nieprawidłowy. Poproś właściciela konia o ponowne wysłanie zaproszenia albo wpisz kod w aplikacji („Mam kod zaproszenia”).", "ios": "Pobierz na iPhone’a", "and_": "Pobierz na Androida", "free": "Jeden koń za darmo, bez reklam.", "priv": "Polityka prywatności", "privh": "../pl/prywatnosc.html", "done": "Skopiowano: ", "sel": "Zaznacz kod i skopiuj go."}};
+  var X=T[L]||null;
+  if(X){document.documentElement.lang=L;document.title=X.title;
+    document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t"),dl=$("fb-dl");
+      if(k==="fb"){var h=dl.href;e.innerHTML=X.fb;var a=e.querySelector("a");a.id="fb-dl";a.href=h}
+      else e.textContent=X[k];
+      if(k==="priv")e.href=X.privh})}
   var u=navigator.userAgent||"",isI=/iPhone|iPad|iPod/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1),isA=/Android/i.test(u);
   var play=$("and").href;
   /* telefonon csak a saját áruháza látszik */
@@ -115,9 +125,9 @@
   /* számítógépen nincs mit megnyitni: a kód és az áruházgombok maradnak */
   else $("open-row").hidden=true;
   $("copy").addEventListener("click",function(){
-    var done=function(){$("copied").textContent="Kimásolva: "+c};
+    var done=function(){$("copied").textContent=(X?X.done:"Kimásolva: ")+c};
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(done,fallback);else fallback();
-    function fallback(){try{var r=document.createRange();r.selectNodeContents($("code"));var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");done()}catch(e){$("copied").textContent="Jelöld ki a kódot, és másold ki."}}
+    function fallback(){try{var r=document.createRange();r.selectNodeContents($("code"));var s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand("copy");done()}catch(e){$("copied").textContent=X?X.sel:"Jelöld ki a kódot, és másold ki."}}
   });
 })();
 </script>

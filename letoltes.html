@@ -24,6 +24,11 @@
 <link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/nunito-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<style>
+/* idegen nyelven nincs telefonkép: maradjon hely alul; a hosszabb szavak törhessenek */
+.idegen .hero{padding-bottom:48px}
+@media (max-width:700px){.idegen .facts ul{display:flex;flex-direction:column;gap:8px}.idegen .facts li{white-space:normal}}
+</style>
 </head>
 <body>
 <a class="skip" href="#tartalom">Ugrás a tartalomra</a>
@@ -43,17 +48,17 @@
   <svg class="rosette" style="width:760px;right:-260px;top:-200px" viewBox="-100 -100 200 200" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true"><circle r="98"/><circle r="62"/><circle r="56"/><circle r="40" stroke-dasharray="1.5 2.5"/><circle r="26"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(0.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(7.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(15.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(22.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(30.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(37.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(45.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(52.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(60.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(67.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(75.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(82.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(90.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(97.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(105.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(112.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(120.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(127.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(135.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(142.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(150.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(157.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(165.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(172.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(180.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(187.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(195.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(202.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(210.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(217.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(225.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(232.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(240.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(247.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(255.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(262.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(270.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(277.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(285.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(292.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(300.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(307.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(315.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(322.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(330.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(337.5)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(345.0)"/><line x1="0" y1="-62" x2="0" y2="-97" transform="rotate(352.5)"/></svg>
   <div class="wrap">
     <div class="hero-copy">
-      <span class="eyebrow">Lovas napló, magyarul</span>
-      <h1 id="h1">A lovad minden ügye, <em>egy helyen.</em></h1>
-      <p class="lead">Szól a patkolás, az oltás és a féreghajtás előtt, vezeti az edzéseket és tételesen számon tartja, mennyivel tartozik a bérlő.</p>
+      <span class="eyebrow" data-t="eb">Lovas napló, magyarul</span>
+      <h1 id="h1" data-h="h1">A lovad minden ügye, <em>egy helyen.</em></h1>
+      <p class="lead" data-t="lead">Szól a patkolás, az oltás és a féreghajtás előtt, vezeti az edzéseket és tételesen számon tartja, mennyivel tartozik a bérlő.</p>
       <div class="dl" id="letoltes">
-        <a class="dl-btn" id="ios" href="https://apps.apple.com/hu/app/id6820250520"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span>Letöltés iPhone-ra</span></a>
-        <a class="dl-btn" id="and" href="https://play.google.com/store/apps/details?id=hu.patanaplo.app"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .4.4.6.7.4L21 12.4c.3-.2.3-.6 0-.8L4.7 2.2c-.3-.2-.7 0-.7.4z"/></svg><span>Letöltés Androidra</span></a>
+        <a class="dl-btn" id="ios" href="https://apps.apple.com/hu/app/id6820250520"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.7zM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3z"/></svg><span data-t="ios">Letöltés iPhone-ra</span></a>
+        <a class="dl-btn" id="and" href="https://play.google.com/store/apps/details?id=hu.patanaplo.app"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.6v18.8c0 .4.4.6.7.4L21 12.4c.3-.2.3-.6 0-.8L4.7 2.2c-.3-.2-.7 0-.7.4z"/></svg><span data-t="and_">Letöltés Androidra</span></a>
       </div>
-      <p class="pp"><span>Egy lóra ingyenes, reklám nélkül.</span> <a href="adatvedelem.html">Adatvédelmi tájékoztató</a></p>
-      <div class="qr"><img src="img/qr.png" alt="QR-kód a letöltéshez" width="88" height="88"><span>Számítógépen nézed? Olvasd be a kódot a telefonod kamerájával, és rögtön a megfelelő áruház nyílik meg.</span></div>
+      <p class="pp"><span data-t="free">Egy lóra ingyenes, reklám nélkül.</span> <a href="adatvedelem.html" data-t="priv">Adatvédelmi tájékoztató</a></p>
+      <div class="qr"><img src="img/qr.png" alt="QR-kód a letöltéshez" width="88" height="88"><span data-t="qr">Számítógépen nézed? Olvasd be a kódot a telefonod kamerájával, és rögtön a megfelelő áruház nyílik meg.</span></div>
     </div>
-    <div class="stage" aria-hidden="false">
+    <div class="stage" id="stage" aria-hidden="false">
       <div class="phone p-back"><div class="screen"><div class="sb" aria-hidden="true"><span>9:41</span><i><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 28 12"><rect x=".6" y=".6" width="23" height="10.8" rx="3.2" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.1"/><rect x="2.4" y="2.4" width="19.4" height="7.2" rx="1.8" fill="currentColor"/><rect x="25" y="4" width="1.8" height="4" rx=".9" fill="currentColor" fill-opacity=".45"/></svg></i></div><img src="img/app/h2_koltseg.webp" width="720" height="1558" alt="Költségek képernyő: havi összesítő kategóriánként és a bérlő tartozása" fetchpriority="low"></div></div>
       <div class="phone p-front"><div class="screen"><div class="sb" aria-hidden="true"><span>9:41</span><i><svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 28 12"><rect x=".6" y=".6" width="23" height="10.8" rx="3.2" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1.1"/><rect x="2.4" y="2.4" width="19.4" height="7.2" rx="1.8" fill="currentColor"/><rect x="25" y="4" width="1.8" height="4" rx=".9" fill="currentColor" fill-opacity=".45"/></svg></i></div><img src="img/app/h1_ma.webp" width="720" height="1558" alt="A Ma képernyő: a hét teendői, késő féregtelenítés, gyógyszer, fogyó takarmány" fetchpriority="high"></div></div>
       <div class="float" aria-hidden="true"><img src="img/ikon.png" alt=""><div><b>Csillag · Féregtelenítés</b><span class="k">5&nbsp;napja késik · Elvégezve?</span></div></div>
@@ -61,7 +66,7 @@
   </div>
 </section>
 
-<div class="facts">
+<div class="facts" id="facts">
   <div class="wrap">
     <ul>
       <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Magyarul</li>
@@ -77,15 +82,15 @@
 <section class="sec short" aria-labelledby="h-mit">
   <div class="wrap">
     <div class="sec-head c">
-      <span class="eyebrow">Mit tud?</span>
-      <h2 id="h-mit">Amiért a&nbsp;lovasok használják</h2>
+      <span class="eyebrow" id="mit">Mit tud?</span>
+      <h2 id="h-mit" data-t="h2">Amiért a&nbsp;lovasok használják</h2>
     </div>
     <div class="grid feat">
       <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></div><h3>Időben szól</h3><p>Patkolás, oltás, féreghajtás, fogászat: értesítést kapsz, mielőtt esedékes.</p></div>
       <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Elszámolás a bérlővel</h3><p>Ki mit fizetett, és ki kinek tartozik – tételenként, emlékeztetővel.</p></div>
       <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 5.2a3.5 3.5 0 0 1 0 6.6M18 14.8c2 .7 3.2 2.4 3.5 5.2"/></svg></div><h3>Közös ló</h3><p>A bérlőd, az edződ vagy a családod a saját telefonján is látja és vezeti. Nekik ingyenes.</p></div>
     </div>
-    <div class="more-links">
+    <div class="more-links" id="more">
       <a class="link" href="./">Minden funkció és a csomagok <span aria-hidden="true">→</span></a>
       <a class="link" href="lovardak.html">Lovardát vezetsz? Nézd meg, mit kapsz <span aria-hidden="true">→</span></a>
     </div>
@@ -95,6 +100,26 @@
 
 
 
+<script>
+(function(){
+  /* Az oldal nyelve a böngészőé: ha a magyar szerepel a nyelvek között (vagy a gép magyar időzónájú), magyar; különben angol.
+     A német és a lengyel kész, de addig nem él, amíg az app sem látszik ezeken a nyelveken (ON). */
+  var ON=["en"],LS=(navigator.languages||[navigator.language||""]).map(function(x){return String(x).slice(0,2).toLowerCase()}),TZ="";
+  try{TZ=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
+  var L=LS.indexOf("hu")>=0||TZ==="Europe/Budapest"?"hu":ON.indexOf(LS[0])>=0?LS[0]:"en";
+  var T={"en": {"title": "Patanapló – everything about your horse in one place", "eb": "Horse diary", "h1": "Everything about your horse, <em>in one place.<\/em>", "lead": "It reminds you before the farrier, vaccinations and worming, keeps your training diary and tracks, item by item, who owes what when you share a horse.", "ios": "Download for iPhone", "and_": "Download for Android", "free": "Free for one horse, no ads.", "priv": "Privacy policy", "privh": "en/privacy.html", "qr": "On a computer? Scan the code with your phone's camera and the right store opens.", "f": ["Free for one horse", "No ads", "iPhone and Android", "Cloud backup in the EU", "Free for your sharer"], "h2": "Why riders use it", "c": [["Reminders in time", "Farrier, vaccinations, worming, dental checks: you get a notification before they're due."], ["Settling up with your sharer", "Who paid what and who owes whom – item by item, with reminders."], ["Shared horse", "Your sharer, trainer or family can see and keep the records on their own phone. It's free for them."]]}, "de": {"title": "Patanapló – alles rund um dein Pferd an einem Ort", "eb": "Pferdetagebuch", "h1": "Alles rund um dein Pferd, <em>an einem Ort.<\/em>", "lead": "Erinnert rechtzeitig an Hufschmied, Impfung und Wurmkur, führt dein Trainingstagebuch und zeigt Posten für Posten, was deine Reitbeteiligung noch schuldet.", "ios": "Für iPhone laden", "and_": "Für Android laden", "free": "Für ein Pferd kostenlos, ohne Werbung.", "priv": "Datenschutzerklärung", "privh": "de/datenschutz.html", "qr": "Du bist am Computer? Scanne den Code mit der Handykamera, und der passende Store öffnet sich.", "f": ["Für ein Pferd kostenlos", "Ohne Werbung", "iPhone und Android", "Cloud-Backup in der EU", "Für die Reitbeteiligung kostenlos"], "h2": "Darum nutzen Reiter die App", "c": [["Erinnert rechtzeitig", "Hufschmied, Impfung, Wurmkur, Zahnkontrolle: Du bekommst eine Benachrichtigung, bevor etwas fällig ist."], ["Abrechnung mit der Reitbeteiligung", "Wer was bezahlt hat und wer wem etwas schuldet – Posten für Posten, mit Erinnerung."], ["Gemeinsames Pferd", "Reitbeteiligung, Trainer oder Familie sehen und führen alles auf dem eigenen Handy. Für sie kostenlos."]]}, "pl": {"title": "Patanapló – wszystko o koniu w jednym miejscu", "eb": "Dziennik konia", "h1": "Wszystko o twoim koniu <em>w jednym miejscu.<\/em>", "lead": "Przypomina o kowalu, szczepieniach i odrobaczaniu, prowadzi dziennik treningów i pokazuje pozycja po pozycji, ile ma do oddania dzierżawca.", "ios": "Pobierz na iPhone’a", "and_": "Pobierz na Androida", "free": "Jeden koń za darmo, bez reklam.", "priv": "Polityka prywatności", "privh": "pl/prywatnosc.html", "qr": "Jesteś przy komputerze? Zeskanuj kod aparatem telefonu, a otworzy się właściwy sklep.", "f": ["Jeden koń za darmo", "Bez reklam", "iPhone i Android", "Kopia w chmurze w UE", "Dla dzierżawcy za darmo"], "h2": "Dlaczego warto", "c": [["Przypomina na czas", "Kowal, szczepienia, odrobaczanie, kontrola zębów: powiadomienie przychodzi przed terminem."], ["Rozliczenia z dzierżawcą", "Kto za co zapłacił i kto komu jest winien – pozycja po pozycji, z przypomnieniem."], ["Wspólny koń", "Dzierżawca, trener lub rodzina widzą i prowadzą wszystko na własnym telefonie. Dla nich za darmo."]]}};
+  var X=T[L];if(!X)return;var $=function(id){return document.getElementById(id)};
+  document.documentElement.lang=L;document.documentElement.classList.add("idegen");document.title=X.title;
+  document.querySelectorAll("[data-t]").forEach(function(e){var k=e.getAttribute("data-t");e.textContent=X[k];if(k==="priv")e.href=X.privh});
+  $("h1").innerHTML=X.h1;$("mit").hidden=true;$("more").hidden=true;
+  /* a telefonképek és a menü magyarok: idegen nyelven nem látszanak */
+  $("stage").hidden=true;$("stage").style.display="none";document.querySelectorAll("header nav,.skip").forEach(function(e){e.style.display="none"});
+  $("mit").style.display=$("more").style.display="none";
+  var li=$("facts").querySelectorAll("li");li[0].style.display="none";X.f.forEach(function(t,i){var e=li[i+1];if(e)e.lastChild.nodeValue=t});
+  document.querySelectorAll(".feat .card").forEach(function(c,i){if(!X.c[i]){c.style.display="none";return}c.querySelector("h3").textContent=X.c[i][0];c.querySelector("p").textContent=X.c[i][1]});
+  /* a magyar bolt helyett a saját ország áruháza */
+  $("ios").href=$("ios").href.replace("/hu/app/","/app/")})();
+</script>
 <script>
 /* Telefonon rögtön a megfelelő áruházba visz; számítógépen az oldal marad (QR-kóddal). Nincs követés, nincs süti.
    Az Android- és az iPhone-linkbe címke kerül, hogy a Play Console-ban és az App Store Connectben lássuk, honnan jöttek: ?r=ajanlo (az appból ajánlva), ?r=qr; címke nélkül a hirdetés. A címke a Play app megnyitásakor is megmarad (market: referrer). */
